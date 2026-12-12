@@ -1,0 +1,13 @@
+# generated media / project output
+clips/
+final.mp4
+*.mp3
+*.wav
+check*.jpg
+out/
+
+# python
+__pycache__/
+*.pyc
+
+.DS_Store
